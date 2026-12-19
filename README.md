@@ -77,8 +77,7 @@ sequenceDiagram
     AI->>BA: 7. Outputs structured, domain aligned behavior specs & data contracts
     BA->>BA: 8. Audits for cross domain boundary drift & signs off
     BA->>Spec: 9. Dispatches production ready specs to Web, iOS & Android squads
-
-    ```
+```
 ## 4. Artifact: Repository Architecture & Decision Governance
 
 To make this operating model repeatable across squads, I structured the framework as a living governance repository with clear human versus AI decision rights:
